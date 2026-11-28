@@ -1,0 +1,24 @@
+{
+  "name": "riptide-llm",
+  "version": "0.1.0",
+  "description": "Prompt-injection test bench: attack your own chatbot with a library of injection and extraction attacks, measured with canaries, not vibes.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "riptide": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "demo": "node src/cli.js --target mock:vulnerable && node src/cli.js --target mock:hardened --out demo-output",
+    "scan": "node src/cli.js"
+  },
+  "keywords": ["llm", "security", "prompt-injection", "red-team", "owasp", "claude"],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "zod": "^4.6.7"
+  }
+}
